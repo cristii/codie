@@ -1,0 +1,22 @@
+[
+  ["What is a hash map useful for in Two Sum?", "O(1) average complement lookups.", "array,hash-map", "fs-python"],
+  ["What invariant does binary search maintain?", "The target, if present, remains inside the current low/high bounds.", "binary-search", "fs-algorithms"],
+  ["Why use a stack for parentheses?", "The most recent opener must be closed first.", "stack,string", "fs-algorithms"],
+  ["What is idempotency in APIs?", "Repeating the same request has the same effect as making it once.", "backend,http", "fs-backend"],
+  ["What is a database index?", "A data structure that speeds reads at the cost of write and storage overhead.", "database", "fs-databases"],
+  ["What does ACID stand for?", "Atomicity, Consistency, Isolation, Durability.", "database", "fs-databases"],
+  ["What is horizontal scaling?", "Adding more machines or instances to handle load.", "devops", "devops-scaling"],
+  ["What is CI?", "Continuous integration: automatically building and testing changes.", "devops", "devops-ci"],
+  ["What is a container image?", "A packaged filesystem and metadata used to run a container.", "containers", "devops-containers"],
+  ["What does observability include?", "Logs, metrics, traces, and useful context for debugging systems.", "observability", "devops-observability"],
+  ["What is overfitting?", "A model learning training noise instead of generalizable patterns.", "ml", "ai-ml-basics"],
+  ["What is a validation set?", "Data used to tune decisions without training directly on it.", "ml", "ai-ml-basics"],
+  ["What is feature engineering?", "Transforming raw data into useful model inputs.", "ml", "ai-features"],
+  ["What is model drift?", "Production data changes that reduce model quality over time.", "mlops", "ai-mlops"],
+  ["What is a queue used for?", "Decoupling producers and consumers for asynchronous work.", "architecture", "arch-messaging"],
+  ["What is eventual consistency?", "Replicas may differ briefly but converge over time.", "architecture", "arch-distributed"],
+  ["What is a reverse proxy?", "A server that receives client requests and forwards them to backend services.", "backend", "fs-backend"],
+  ["What is Big O?", "A way to describe algorithm growth as input size increases.", "algorithms", "fs-algorithms"],
+  ["What is caching?", "Storing computed or fetched data for faster future reads.", "backend", "fs-backend"],
+  ["What is a load balancer?", "A component that distributes traffic across multiple backends.", "devops", "devops-scaling"]
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "slug": "two-sum",
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "tags": ["array", "hash-map"],
+    "statement": "Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target.",
+    "examples": ["nums = [2,7,11,15], target = 9 -> [0,1]"],
+    "constraints": "Each input has exactly one solution. Do not use the same element twice.",
+    "starter_code": "def two_sum(nums, target):\n    seen = {}\n    for i, value in enumerate(nums):\n        need = target - value\n        if need in seen:\n            return [seen[need], i]\n        seen[value] = i\n    return []\n",
+    "tests": [
+      {"function": "two_sum", "args": [[2, 7, 11, 15], 9], "expected": [0, 1]},
+      {"function": "two_sum", "args": [[3, 2, 4], 6], "expected": [1, 2]}
+    ],
+    "offline_hint": "Use a dictionary from number to index so each complement lookup is O(1)."
+  },
+  {
+    "slug": "valid-parentheses",
+    "title": "Valid Parentheses",
+    "difficulty": "Easy",
+    "tags": ["stack", "string"],
+    "statement": "Given a string containing bracket characters, determine if every opener is closed in the correct order.",
+    "examples": ["s = '()[]{}' -> True", "s = '(]' -> False"],
+    "constraints": "Only the characters ()[]{} are present.",
+    "starter_code": "def is_valid(s):\n    pairs = {')': '(', ']': '[', '}': '{'}\n    stack = []\n    for ch in s:\n        if ch in pairs.values():\n            stack.append(ch)\n        elif not stack or stack.pop() != pairs[ch]:\n            return False\n    return not stack\n",
+    "tests": [
+      {"function": "is_valid", "args": ["()[]{}"], "expected": true},
+      {"function": "is_valid", "args": ["(]"], "expected": false}
+    ],
+    "offline_hint": "Push opening brackets and pop when a matching closing bracket appears."
+  },
+  {
+    "slug": "binary-search",
+    "title": "Binary Search",
+    "difficulty": "Easy",
+    "tags": ["array", "binary-search"],
+    "statement": "Given a sorted array and a target, return the target index or -1.",
+    "examples": ["nums = [-1,0,3,5,9,12], target = 9 -> 4"],
+    "constraints": "The array is sorted in ascending order.",
+    "starter_code": "def search(nums, target):\n    lo, hi = 0, len(nums) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if nums[mid] == target:\n            return mid\n        if nums[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n",
+    "tests": [
+      {"function": "search", "args": [[-1, 0, 3, 5, 9, 12], 9], "expected": 4},
+      {"function": "search", "args": [[-1, 0, 3, 5, 9, 12], 2], "expected": -1}
+    ],
+    "offline_hint": "Maintain inclusive low/high bounds and halve the search space each step."
+  },
+  {
+    "slug": "merge-two-sorted-lists",
+    "title": "Merge Two Sorted Lists",
+    "difficulty": "Easy",
+    "tags": ["linked-list", "recursion"],
+    "statement": "Merge two sorted integer lists into one sorted list. The MVP uses Python lists for easy local testing.",
+    "examples": ["a = [1,2,4], b = [1,3,4] -> [1,1,2,3,4,4]"],
+    "constraints": "Both inputs are sorted ascending.",
+    "starter_code": "def merge_two_lists(a, b):\n    i = j = 0\n    out = []\n    while i < len(a) and j < len(b):\n        if a[i] <= b[j]:\n            out.append(a[i]); i += 1\n        else:\n            out.append(b[j]); j += 1\n    return out + a[i:] + b[j:]\n",
+    "tests": [
+      {"function": "merge_two_lists", "args": [[1, 2, 4], [1, 3, 4]], "expected": [1, 1, 2, 3, 4, 4]},
+      {"function": "merge_two_lists", "args": [[], [0]], "expected": [0]}
+    ],
+    "offline_hint": "Use two pointers and append the smaller current value."
+  },
+  {
+    "slug": "best-time-to-buy-and-sell-stock",
+    "title": "Best Time to Buy and Sell Stock",
+    "difficulty": "Easy",
+    "tags": ["array", "dynamic-programming"],
+    "statement": "Given daily prices, return the maximum profit from one buy followed by one sell.",
+    "examples": ["prices = [7,1,5,3,6,4] -> 5"],
+    "constraints": "You may complete at most one transaction.",
+    "starter_code": "def max_profit(prices):\n    best = 0\n    low = float('inf')\n    for price in prices:\n        low = min(low, price)\n        best = max(best, price - low)\n    return best\n",
+    "tests": [
+      {"function": "max_profit", "args": [[7, 1, 5, 3, 6, 4]], "expected": 5},
+      {"function": "max_profit", "args": [[7, 6, 4, 3, 1]], "expected": 0}
+    ],
+    "offline_hint": "Track the minimum price seen so far and the best sell profit at each day."
+  }
+]

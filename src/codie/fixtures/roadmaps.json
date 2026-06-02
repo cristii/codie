@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "mid-full-stack-developer",
+    "title": "Mid Full Stack Developer",
+    "description": "A practical full-stack path covering Python, web APIs, databases, frontend basics, deployment, and system thinking.",
+    "topics": [
+      {"key": "fs-python", "stage": "Foundation", "title": "Modern Python", "description": "Write typed, tested Python services and scripts.", "resources": ["Python docs", "pytest docs"], "checkpoints": ["Use type hints", "Write pytest tests"], "prerequisites": [], "problems": ["two-sum"], "prompts": ["Explain Python data model basics."]},
+      {"key": "fs-algorithms", "stage": "Foundation", "title": "Algorithms for Interviews", "description": "Practice arrays, stacks, search, and basic complexity.", "resources": ["Local Codie practice set"], "checkpoints": ["Solve Two Sum", "Solve Binary Search"], "prerequisites": ["fs-python"], "problems": ["two-sum", "binary-search", "valid-parentheses"], "prompts": ["Teach binary search invariants."]},
+      {"key": "fs-backend", "stage": "Backend", "title": "HTTP APIs", "description": "Design reliable JSON APIs with auth, validation, and error handling.", "resources": ["FastAPI docs", "HTTP RFC summaries"], "checkpoints": ["Design REST endpoints", "Handle validation"], "prerequisites": ["fs-python"], "problems": [], "prompts": ["Mock a backend API design interview."]},
+      {"key": "fs-databases", "stage": "Backend", "title": "Relational Databases", "description": "Model data, use indexes, and understand transactions.", "resources": ["SQLite docs", "PostgreSQL docs"], "checkpoints": ["Explain indexes", "Use transactions"], "prerequisites": ["fs-backend"], "problems": [], "prompts": ["Evaluate a database schema."]}
+    ]
+  },
+  {
+    "slug": "senior-devops-engineer",
+    "title": "Senior DevOps Engineer",
+    "description": "A path for shipping, operating, and scaling production systems.",
+    "topics": [
+      {"key": "devops-ci", "stage": "Delivery", "title": "CI/CD Systems", "description": "Build reliable automated delivery pipelines.", "resources": ["GitHub Actions docs"], "checkpoints": ["Run tests in CI", "Design deployment gates"], "prerequisites": [], "problems": [], "prompts": ["Review a CI pipeline."]},
+      {"key": "devops-containers", "stage": "Runtime", "title": "Containers", "description": "Package and run services with reproducible images.", "resources": ["OCI image spec"], "checkpoints": ["Explain layers", "Handle secrets safely"], "prerequisites": ["devops-ci"], "problems": [], "prompts": ["Debug a container startup failure."]},
+      {"key": "devops-scaling", "stage": "Operations", "title": "Scaling and Load Balancing", "description": "Scale services and route traffic safely.", "resources": ["SRE workbook"], "checkpoints": ["Explain horizontal scale", "Plan capacity"], "prerequisites": ["devops-containers"], "problems": [], "prompts": ["Design a scaling plan."]},
+      {"key": "devops-observability", "stage": "Operations", "title": "Observability", "description": "Use logs, metrics, and traces to understand production behavior.", "resources": ["OpenTelemetry docs"], "checkpoints": ["Define SLIs", "Trace a request"], "prerequisites": ["devops-scaling"], "problems": [], "prompts": ["Investigate high latency."]}
+    ]
+  },
+  {
+    "slug": "ai-ml-engineer",
+    "title": "AI/ML Engineer",
+    "description": "A path from ML foundations to practical model operations.",
+    "topics": [
+      {"key": "ai-ml-basics", "stage": "Foundation", "title": "ML Fundamentals", "description": "Understand supervised learning, validation, and overfitting.", "resources": ["scikit-learn docs"], "checkpoints": ["Explain train/validation split", "Identify overfitting"], "prerequisites": [], "problems": [], "prompts": ["Teach bias and variance."]},
+      {"key": "ai-features", "stage": "Modeling", "title": "Features and Evaluation", "description": "Create useful features and evaluate model quality.", "resources": ["Pandas docs"], "checkpoints": ["Build feature pipeline", "Choose metrics"], "prerequisites": ["ai-ml-basics"], "problems": [], "prompts": ["Evaluate model metrics."]},
+      {"key": "ai-mlops", "stage": "Production", "title": "MLOps", "description": "Monitor models, detect drift, and ship updates safely.", "resources": ["MLflow docs"], "checkpoints": ["Version models", "Monitor drift"], "prerequisites": ["ai-features"], "problems": [], "prompts": ["Design a model monitoring plan."]},
+      {"key": "arch-distributed", "stage": "Architecture", "title": "Distributed Systems Basics", "description": "Reason about queues, consistency, and failure handling.", "resources": ["Designing Data-Intensive Applications"], "checkpoints": ["Explain queues", "Discuss consistency"], "prerequisites": ["ai-mlops"], "problems": [], "prompts": ["Design an async inference system."]}
+    ]
+  }
+]
